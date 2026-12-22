@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,100:24243e&height=230&section=header&text=Sayan%20Adhikary&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E2%9C%A6%20Full-Stack%20%2B%20Agentic%20AI%20Engineer%20%E2%9C%A6&descAlignY=60&descAlign=50&descSize=20&descColor=c4b5fd" width="100%" />
 
@@ -264,4 +264,61 @@ Built complete JWT auth in both Node.js (Express) and Python (FastAPI) — educa
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,100:24243e&height=120&section=footer" width="100%" />
 
-</div>
+</div> -->
+
+<h1 align="center">Sayan Adhikary</h1>
+
+<p align="center">
+  <strong>Full-Stack Engineer · Agentic AI Developer</strong><br>
+  Kolkata, India · Open to work
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/sayan-adhikary03">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:sayanadhikary003@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/sayanadhikary03?tab=repositories">Repositories</a>
+</p>
+
+## 🥈 2nd place nationally · EY Techathon 6.0
+
+> **185,000+ people participated across India.** My team earned second place with **Retail Buddy**, an AI shopping assistant we presented live to leaders from EY and Aditya Birla Fashion & Retail (ABFRL).
+
+### Retail Buddy
+
+ABFRL challenged us to connect the online and in-store shopping experience. We brought data from both channels together so shoppers could ask questions and get personalised product recommendations in one conversation.
+
+We used a **large language model** to handle customer questions and a **real-time recommendation engine** to suggest products across both channels.
+
+## What I build
+
+I build AI applications from the React interface to the APIs and databases behind it. My current focus is on coordinating AI agents with LangGraph and using retrieval-augmented generation (RAG) to ground answers in relevant data.
+
+### AdMorph AI · Ad creation
+
+I built a React app that brings ad copy, images and video into one workflow. It uses **GPT-4.1 mini** for copy, **FLUX 1.1 Pro** for images and **Wan 2.2** for video, with model access through Replicate.
+
+### CarbonIQ · Carbon credit verification
+
+I built a pipeline that coordinates multiple AI agents to automate carbon credit verification. **LangGraph** manages the workflow, **FastAPI** exposes it through an API, and PostgreSQL and Redis handle data storage.
+
+### JWT authentication · Python and Node.js
+
+I implemented JSON Web Token authentication twice, once with **FastAPI** in Python and once with **Express** in Node.js. The two implementations show how the same authentication flow works in each framework.
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python, JavaScript, TypeScript, C++ for algorithms |
+| **AI & retrieval** | LangChain, LangGraph, OpenAI APIs, ChromaDB, Replicate |
+| **Frontend** | React, Next.js, Tailwind CSS, Vite |
+| **Backend** | FastAPI, Node.js, Express |
+| **Data** | PostgreSQL, MongoDB, Redis, SQLite |
+| **Cloud & tools** | Firebase, AWS fundamentals, Git, GitHub, Postman |
+
+---
+
+**Open to full-stack and AI engineering roles.** If you're building an AI product or looking for a collaborator, [email me](mailto:sayanadhikary003@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/sayan-adhikary03).
+
+[Instagram · @yoursayann](https://instagram.com/yoursayann)
+
