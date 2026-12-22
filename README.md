@@ -266,59 +266,108 @@ Built complete JWT auth in both Node.js (Express) and Python (FastAPI) — educa
 
 </div> -->
 
-<h1 align="center">Sayan Adhikary</h1>
+<div align="center">
+
+<img width="100%" alt="Sayan Adhikary — Full-Stack Engineer & Agentic AI Developer" src="https://capsule-render.vercel.app/api?type=rounded&color=0:101631,52:473099,100:086878&height=188&text=Sayan%20Adhikary&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Full-Stack%20Engineer%20%20%2F%20%20Agentic%20AI%20Developer&descSize=21&descAlignY=72&descColor=DDFBFF" />
+
+<img alt="Building AI agents, retrieval pipelines and full-stack apps" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2300&pause=1700&color=8B70E8&center=true&vCenter=true&width=530&height=48&lines=Building+AI+agents+with+LangGraph;Connecting+LLMs+to+data+with+RAG;Shipping+apps+with+React+and+FastAPI" />
+
+<br>
+
+<a href="https://linkedin.com/in/sayan-adhikary03"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-5142B5?style=for-the-badge" /></a>
+<a href="mailto:sayanadhikary003@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-202443?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/sayanadhikary03?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-086878?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<sub>KOLKATA, INDIA &nbsp; ✦ &nbsp; OPEN TO WORK</sub>
+
+<h2>🥈 National Runner-Up &nbsp;·&nbsp; EY Techathon 6.0</h2>
+
+<img alt="2nd place nationally" src="https://img.shields.io/badge/NATIONAL_RANK-02-FFE04B?style=for-the-badge&labelColor=17182B" />
+<img alt="185,000+ participants across India" src="https://img.shields.io/badge/PARTICIPANTS-185%2C000%2B-77EADA?style=for-the-badge&labelColor=17182B" />
+
+</div>
+
+### Retail Buddy &nbsp; / &nbsp; AI shopping assistant
+
+**How can a shopper move between a store and a website without starting over?** That was the challenge Aditya Birla Fashion & Retail (ABFRL) gave us.
+
+Our team brought online and in-store data together in **Retail Buddy**. Shoppers could ask questions in natural language and get personalised product recommendations in real time, all in one conversation.
+
+> We presented Retail Buddy live to **EY and ABFRL leadership** and took **2nd place nationally** in a competition with **185,000+ participants** across India.
+
+## ✦ Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img alt="Generative AI" src="https://img.shields.io/badge/01_%2F_GENERATIVE_AI-5637BA?style=flat-square" />
+
+### AdMorph AI
+
+I built a React app where creators can write ad copy, generate images and produce video in one workflow.
+
+**Copy** · GPT-4.1 mini  
+**Images** · FLUX 1.1 Pro  
+**Video** · Wan 2.2 via Replicate
+
+</td>
+<td width="50%" valign="top">
+
+<img alt="Multi-agent systems" src="https://img.shields.io/badge/02_%2F_MULTI--AGENT_SYSTEMS-086878?style=flat-square" />
+
+### CarbonIQ
+
+I built a pipeline that coordinates multiple AI agents to automate carbon credit verification.
+
+**Orchestration** · LangGraph  
+**API** · FastAPI  
+**Data** · PostgreSQL and Redis
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<img alt="Backend engineering" src="https://img.shields.io/badge/03_%2F_BACKEND_ENGINEERING-39447C?style=flat-square" />
+
+### JWT authentication
+
+I implemented the same token-based sign-in flow in **Python with FastAPI** and **Node.js with Express** so developers can compare the two implementations side by side.
+
+</td>
+</tr>
+</table>
+
+## ✦ My toolkit
 
 <p align="center">
-  <strong>Full-Stack Engineer · Agentic AI Developer</strong><br>
-  Kolkata, India · Open to work
+  <img alt="Python, TypeScript, React, Next.js, Tailwind, FastAPI, Node.js, PostgreSQL, Redis and Git" src="https://skillicons.dev/icons?i=py,ts,react,nextjs,tailwind,fastapi,nodejs,postgres,redis,git&theme=dark" />
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/sayan-adhikary03">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:sayanadhikary003@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/sayanadhikary03?tab=repositories">Repositories</a>
-</p>
+| Focus | Technologies |
+| :--- | :--- |
+| **AI agents & retrieval** | LangGraph, LangChain, OpenAI APIs, ChromaDB, RAG, Replicate |
+| **Web apps** | JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite |
+| **APIs & data** | Python, FastAPI, Node.js, Express, PostgreSQL, Redis, MongoDB, SQLite |
 
-## 🥈 2nd place nationally · EY Techathon 6.0
+<details>
+<summary><b>More tools &amp; foundations</b></summary>
 
-> **185,000+ people participated across India.** My team earned second place with **Retail Buddy**, an AI shopping assistant we presented live to leaders from EY and Aditya Birla Fashion & Retail (ABFRL).
+Git, GitHub, Postman, Firebase, AWS fundamentals, system design, data structures and algorithms in C++.
 
-### Retail Buddy
+</details>
 
-ABFRL challenged us to connect the online and in-store shopping experience. We brought data from both channels together so shoppers could ask questions and get personalised product recommendations in one conversation.
+<div align="center">
 
-We used a **large language model** to handle customer questions and a **real-time recommendation engine** to suggest products across both channels.
+<h2>Let’s build together</h2>
 
-## What I build
+Open to **full-stack engineering** and **agentic AI** roles.
 
-I build AI applications from the React interface to the APIs and databases behind it. My current focus is on coordinating AI agents with LangGraph and using retrieval-augmented generation (RAG) to ground answers in relevant data.
+[Email me](mailto:sayanadhikary003@gmail.com) &nbsp; ✦ &nbsp; [LinkedIn](https://linkedin.com/in/sayan-adhikary03) &nbsp; ✦ &nbsp; [Instagram](https://instagram.com/yoursayann)
 
-### AdMorph AI · Ad creation
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:101631,52:473099,100:086878&height=78&section=footer" />
 
-I built a React app that brings ad copy, images and video into one workflow. It uses **GPT-4.1 mini** for copy, **FLUX 1.1 Pro** for images and **Wan 2.2** for video, with model access through Replicate.
+</div>
 
-### CarbonIQ · Carbon credit verification
-
-I built a pipeline that coordinates multiple AI agents to automate carbon credit verification. **LangGraph** manages the workflow, **FastAPI** exposes it through an API, and PostgreSQL and Redis handle data storage.
-
-### JWT authentication · Python and Node.js
-
-I implemented JSON Web Token authentication twice, once with **FastAPI** in Python and once with **Express** in Node.js. The two implementations show how the same authentication flow works in each framework.
-
-## Technical toolkit
-
-| Area | Technologies |
-| --- | --- |
-| **Languages** | Python, JavaScript, TypeScript, C++ for algorithms |
-| **AI & retrieval** | LangChain, LangGraph, OpenAI APIs, ChromaDB, Replicate |
-| **Frontend** | React, Next.js, Tailwind CSS, Vite |
-| **Backend** | FastAPI, Node.js, Express |
-| **Data** | PostgreSQL, MongoDB, Redis, SQLite |
-| **Cloud & tools** | Firebase, AWS fundamentals, Git, GitHub, Postman |
-
----
-
-**Open to full-stack and AI engineering roles.** If you're building an AI product or looking for a collaborator, [email me](mailto:sayanadhikary003@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/sayan-adhikary03).
-
-[Instagram · @yoursayann](https://instagram.com/yoursayann)
 
